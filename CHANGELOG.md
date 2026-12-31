@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 (2026-12-31)
+
+- Menu links now point at real page sections, and generated pages no longer repeat the home link, as flagged by WAVE
+- `?view=heat` opens the same view as `#heat`, so tools that drop the part after `#` can check every view
+
 ## 1.0.0 (2026-12-31)
 
 First version.

@@ -86,6 +86,21 @@ try {
       assert.deepEqual(new Set(loose), ends, `route from ${c.id} to ${to} is one unbroken chain`);
     }
 
+  // menu links point at real sections, and ?view= opens the same view as the hash
+  await page.goto(url);
+  assert.deepEqual(
+    await page.$$eval('header nav a', (a) =>
+      a.filter((x) => !document.querySelector(x.hash)).map((x) => x.hash),
+    ),
+    [],
+    'every menu link has a target',
+  );
+  await page.goto(`${url}?view=heat`);
+  assert.equal(await page.innerText('#ph'), 'Extreme heat');
+  await page.goto('about:blank');
+  await page.goto(`${url}#board`);
+  assert.equal(await page.evaluate('scrollY'), 0, 'opening straight to a page keeps the header in view');
+
   // search
   await page.click('#find-open');
   await page.fill('#find-q', 'formula');

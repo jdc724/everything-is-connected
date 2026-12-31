@@ -126,7 +126,7 @@ ${seo({ title, description, path, base, data })}
 <a class="skip" href="#main">Skip to main content</a>
 <header>
 <a class="brand" href="${base}">Everything is connected</a>
-<nav aria-label="Main"><ul><li><a href="${base}">Map</a></li><li><a href="${base}concepts/"${current('concepts')}>Concepts</a></li><li><a href="${base}situations/"${current('situations')}>Situations</a></li></ul></nav>
+<nav aria-label="Main"><ul><li><a href="${base}concepts/"${current('concepts')}>Concepts</a></li><li><a href="${base}situations/"${current('situations')}>Situations</a></li></ul></nav>
 </header>
 <main id="main" tabindex="-1">
 <div class="hero">

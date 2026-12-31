@@ -456,7 +456,8 @@ ${n.length ? `<h3>What affects it</h3><ul class="links">${n.map((l) => linkLi(l,
     started = true;
     const [head, x, ...rest] = hash.split('-');
     const page = ['situations', 'board', 'sources'].includes(hash) ? hash : 'map';
-    for (const v of ['map', 'situations', 'board', 'sources']) $(`v-${v}`).hidden = v !== page;
+    for (const v of ['map', 'situations', 'board', 'sources'])
+      $(v === 'map' ? 'v-map' : v).hidden = v !== page;
     let title = '',
       tab = page === 'map' ? 'map' : hash,
       focus = page === 'map' ? 'ph' : `h-${page}`;
@@ -608,6 +609,9 @@ ${n.length ? `<h3>What affects it</h3><ul class="links">${n.map((l) => linkLi(l,
     show();
     fit();
   });
+  // ?view=heat opens the same view as #heat, for tools and links that drop the part after #
+  const asked = new URLSearchParams(location.search).get('view');
+  if (asked && !location.hash) history.replaceState(null, '', `#${encodeURIComponent(asked)}`);
   $('pick').innerHTML = options('', 'All concepts');
   scenes();
   small = innerWidth < 660;

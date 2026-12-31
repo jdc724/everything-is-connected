@@ -783,3 +783,11 @@ footer nav a {
 #board-body > * + * {
   margin-top: 18px;
 }
+
+/* linked sections keep the header in view when an address opens straight to them */
+#path,
+#situations,
+#board,
+#sources {
+  scroll-margin-top: 220px;
+}
