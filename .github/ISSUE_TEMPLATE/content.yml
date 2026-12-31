@@ -4,7 +4,7 @@ labels: [content]
 body:
   - type: markdown
     attributes:
-      value: Please leave out client details and anything confidential.
+      value: Please leave out client details and anything confidential. Issues here are public.
   - type: input
     id: about
     attributes:

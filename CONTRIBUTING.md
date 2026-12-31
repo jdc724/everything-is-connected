@@ -1,6 +1,8 @@
 # Contributing
 
-Corrections from people who do this work are the most useful contribution. Never include client information or anything confidential.
+Corrections from people who do this work are the most useful contribution. You don't need to write code: [open an issue](https://github.com/jdc724/everything-is-connected/issues/new/choose) and describe the change.
+
+Never include client information or anything confidential. Everything here is public.
 
 ## Edit the content
 

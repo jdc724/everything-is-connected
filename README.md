@@ -1,8 +1,14 @@
 # Everything Is Connected
 
+[![Checks](https://github.com/jdc724/everything-is-connected/actions/workflows/checks.yml/badge.svg)](https://github.com/jdc724/everything-is-connected/actions/workflows/checks.yml)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-8e1c48)](LICENSE)
+[![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-8e1c48)](LICENSE-CONTENT)
+
 An interactive map for local health departments. Explore connections between concepts across science, society, economics, health and technology, and see what your department can do about them.
 
-![A ring of 70 concepts joined by colored threads. Extreme heat is selected, and a panel beside it lists what heat affects.](assets/img/screenshot-map.png)
+**[Open the map](https://jdc724.github.io/everything-is-connected/)** · [Browse concepts](https://jdc724.github.io/everything-is-connected/concepts/) · [Browse situations](https://jdc724.github.io/everything-is-connected/situations/)
+
+[![A ring of 70 concepts joined by colored threads. Extreme heat is selected, and a panel beside it lists what heat affects.](assets/img/screenshot-map.png)](https://jdc724.github.io/everything-is-connected/)
 
 ## What it does
 
@@ -75,4 +81,4 @@ The board is saved in the browser's local storage. It isn't sent anywhere, doesn
 
 Code is under the [MIT License](LICENSE). Content, meaning `assets/js/data.js` and the pages generated from it, is under [CC BY 4.0](LICENSE-CONTENT). To credit it: "Everything Is Connected by jdc724, CC BY 4.0", with a link to this repository. The [Public Sans](https://github.com/uswds/public-sans) typeface is under the [SIL Open Font License](assets/fonts/OFL.txt).
 
-A companion to the [Public Health Skill Tree](https://github.com/jdc724/public-health-skill-tree). Linked sources belong to their publishers. The photo of John Corbin isn't covered by either license. This is an independent project, not affiliated with or endorsed by any agency it links to.
+A companion to the [Public Health Skill Tree](https://jdc724.github.io/public-health-skill-tree/). Linked sources belong to their publishers. The photo of John Corbin isn't covered by either license. This is an independent project, not affiliated with or endorsed by any agency it links to.
