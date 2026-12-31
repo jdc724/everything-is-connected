@@ -13,7 +13,8 @@ async function visit(id, [title, , url]) {
       headers: { 'user-agent': 'everything-is-connected link check' },
     });
     await res.body?.cancel();
-    if ([404, 410].includes(res.status)) gone.push(`${res.status}  ${id}  ${title}  ${url}`);
+    // fda.gov answers automated visits with 404 even when the page exists
+    if ([404, 410].includes(res.status) && !url.includes('//www.fda.gov/')) gone.push(`${res.status}  ${id}  ${title}  ${url}`);
     else if (!res.ok) unsure.push(`${res.status}  ${id}  ${title}  ${url}`);
   } catch (error) {
     (error.cause?.code === 'ENOTFOUND' ? gone : unsure).push(

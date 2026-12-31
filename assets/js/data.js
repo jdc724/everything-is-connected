@@ -55,7 +55,7 @@ const SOURCES = {
   fphs: ['Foundational Public Health Services', 'PHAB', 'https://phaboard.org/infrastructure/the-foundational-public-health-services/'],
   tracie: ['ASPR TRACIE', 'HHS ASPR', 'https://asprtracie.hhs.gov/'],
   cyber: ['Cybersecurity topic collection', 'ASPR TRACIE', 'https://asprtracie.hhs.gov/technical-resources/86/cybersecurity/0'],
-  foodcode: ['FDA Food Code 2022', 'FDA', 'https://www.fda.gov/food/fda-food-code/food-code-2022'],
+  foodcode: ['FDA Food Code 2026', 'FDA', 'https://www.fda.gov/food/fda-food-code/food-code-2026'],
   cifor: ['CIFOR foodborne outbreak guidelines and toolkit', 'Council to Improve Foodborne Outbreak Response', 'https://cifor.us/'],
   heart: ['Heart Disease Risk Factors', 'CDC', CDC + 'heart-disease/risk-factors/index.html'],
   chronic: ['Health and Economic Costs of Chronic Conditions', 'CDC', CDC + 'chronic-disease/data-research/facts-stats/index.html'],
