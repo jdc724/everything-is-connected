@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.woff2 binary
+concepts/*.html linguist-generated
+situations/*.html linguist-generated
+sitemap.xml linguist-generated

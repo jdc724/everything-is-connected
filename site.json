@@ -1,0 +1,13 @@
+{
+  "site": "https://jdc724.github.io/everything-is-connected/",
+  "repository": "https://github.com/jdc724/everything-is-connected",
+  "updated": "2026-12-31",
+  "connect": {
+    "message": "The most underrated skill in public health is networking.",
+    "invitation": "Connect with me on LinkedIn!",
+    "button": "Connect",
+    "name": "John Corbin",
+    "photo": "assets/img/john-corbin.jpg",
+    "url": "https://www.linkedin.com/in/johnathonc"
+  }
+}

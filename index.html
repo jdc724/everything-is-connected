@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- seo:start -->
+<title>Everything Is Connected: A Public Health Map</title>
+<meta name="description" content="A free, interactive map for local health departments. Follow 203 connections between 70 concepts in science, society, economics, health and technology.">
+<link rel="canonical" href="https://jdc724.github.io/everything-is-connected/">
+<meta name="theme-color" content="#3d1024">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Everything Is Connected">
+<meta property="og:title" content="Everything Is Connected: A Public Health Map">
+<meta property="og:description" content="A free, interactive map for local health departments. Follow 203 connections between 70 concepts in science, society, economics, health and technology.">
+<meta property="og:url" content="https://jdc724.github.io/everything-is-connected/">
+<meta property="og:image" content="https://jdc724.github.io/everything-is-connected/assets/img/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A ring of concepts joined by colored threads beside the words Everything Is Connected">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Everything Is Connected","url":"https://jdc724.github.io/everything-is-connected/","inLanguage":"en"},{"@type":"WebApplication","name":"Everything Is Connected","url":"https://jdc724.github.io/everything-is-connected/","description":"A free, interactive map for local health departments. Follow 203 connections between 70 concepts in science, society, economics, health and technology.","applicationCategory":"EducationalApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"image":"https://jdc724.github.io/everything-is-connected/assets/img/social-card.png","dateModified":"2026-12-31","audience":{"@type":"Audience","audienceType":"Local health department staff"}}]}</script>
+<!-- seo:end -->
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+<a class="skip" href="#main" id="skip">Skip to main content</a>
+<header>
+<a class="brand" href="./">Everything is connected</a>
+<nav aria-label="Main"><ul>
+<li><a href="#map">Explore</a></li><li><a href="#path">Connect two</a></li><li><a href="#situations">Situations</a></li><li><a href="#board">My board</a></li><li><a href="#sources">Sources</a></li>
+</ul></nav>
+<button id="find-open" type="button">Find a concept</button>
+</header>
+<main id="main" tabindex="-1">
+<section id="v-map" aria-labelledby="h-map">
+<div class="stage">
+<div class="top"><h1 id="h-map" tabindex="-1">Everything is connected</h1>
+<div><label for="pick">Concept</label><select id="pick"></select></div></div>
+<svg id="map" viewBox="-20 -20 1040 1040" role="group" aria-label="Map of concepts. Use the arrow keys to move between concepts and Enter to choose one."></svg>
+<p class="hint" id="hint"></p>
+</div>
+<div class="panel" id="panel"></div>
+</section>
+<section class="page" id="v-situations" hidden aria-labelledby="h-situations">
+<h1 id="h-situations" tabindex="-1">Situations</h1>
+<p class="lead">Twelve things that land on a health department’s desk. Each one follows the connections outward and gives your team questions to work through. The details are made up.</p>
+<ul class="scenes" id="scenes"></ul>
+</section>
+<section class="page" id="v-board" hidden aria-labelledby="h-board">
+<h1 id="h-board" tabindex="-1">My board</h1>
+<p class="lead">Save concepts and connections, note what they look like where you work, and take the list to your next meeting.</p>
+<div id="board-body"></div>
+</section>
+<section class="page" id="v-sources" hidden aria-labelledby="h-sources">
+<h1 id="h-sources" tabindex="-1">Sources</h1>
+<p class="lead">Public agencies, universities and health policy groups behind the concepts. Start here before you cite a connection.</p>
+<div class="f" style="max-width:420px"><label for="src-q">Search sources</label><input id="src-q" type="search" autocomplete="off"></div>
+<p id="src-n" role="status" class="mut"></p><ul id="src-list" class="res lib"></ul>
+</section>
+</main>
+<!-- browse:start -->
+<div class="browse"><div>
+<nav aria-labelledby="browse-c"><h2 id="browse-c">Browse all concepts</h2><ul>
+<li><a href="concepts/#sci">Science</a> <span class="mut">12 concepts</span></li>
+<li><a href="concepts/#soc">Society</a> <span class="mut">14 concepts</span></li>
+<li><a href="concepts/#eco">Economics</a> <span class="mut">13 concepts</span></li>
+<li><a href="concepts/#hea">Health</a> <span class="mut">17 concepts</span></li>
+<li><a href="concepts/#tec">Technology</a> <span class="mut">14 concepts</span></li>
+</ul></nav>
+<nav aria-labelledby="browse-s"><h2 id="browse-s">Browse by situation</h2><ul>
+<li><a href="situations/heat-wave.html">A week-long heat wave</a></li>
+<li><a href="situations/plant-closing.html">The largest employer closes</a></li>
+<li><a href="situations/measles-school.html">A measles case at a school</a></li>
+<li><a href="situations/lead-homes.html">High lead levels on one street</a></li>
+<li><a href="situations/birth-unit.html">The birth unit is closing</a></li>
+<li><a href="situations/overdose-spike.html">A spike in overdoses</a></li>
+<li><a href="situations/boil-water.html">A boil water notice</a></li>
+<li><a href="situations/smoke-week.html">Smoke settles over the county</a></li>
+<li><a href="situations/new-housing.html">A new housing development</a></li>
+<li><a href="situations/budget-cut.html">A cut to the health department</a></li>
+<li><a href="situations/cyberattack.html">Records are locked by an attack</a></li>
+<li><a href="situations/absences.html">Too many empty desks</a></li>
+</ul></nav>
+</div></div>
+<!-- browse:end -->
+<!-- footer:start -->
+<footer>
+<p>Your board is saved only in this browser. Nothing you save or type is sent anywhere.</p>
+<p>Connections are short summaries of commonly reported relationships. Strength of evidence varies, and local conditions matter. Check the sources and your own data before you act or cite. Your state’s laws and local protocols come first.</p>
+<p>Updated <time datetime="2026-12-31">December 31, 2026</time>. Content is free to reuse with credit under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+<nav aria-label="Footer"><ul><li><a href="./">Open the map</a></li><li><a href="https://github.com/jdc724/everything-is-connected">Source code on GitHub</a></li><li><a href="https://github.com/jdc724/everything-is-connected/issues/new/choose">Report a problem</a></li></ul></nav>
+</footer>
+<aside class="connect" id="connect" aria-label="Connect with John Corbin" hidden>
+<img src="assets/img/john-corbin.jpg" alt="John Corbin" width="72" height="72">
+<div><p><strong>The most underrated skill in public health is networking.</strong></p>
+<p>Connect with me on LinkedIn!</p>
+<a href="https://www.linkedin.com/in/johnathonc" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-7 7-7s7 3 7 7M19 8v6M16 11h6"/></svg>Connect<span class="vh"> with John Corbin on LinkedIn (opens in a new tab)</span></a></div>
+<button type="button" id="connect-close"><span class="vh">Close this message</span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 3 10 10M13 3 3 13"/></svg></button>
+</aside>
+<script src="assets/js/connect.js" defer></script>
+<!-- footer:end -->
+<dialog id="find" aria-labelledby="find-h">
+<div class="row sp"><h2 id="find-h">Find a concept</h2><button type="button" id="find-x">Close</button></div>
+<div><label for="find-q" style="font-weight:600">Search concepts, topics and partners</label><input id="find-q" type="text" enterkeyhint="search" autocomplete="off" placeholder="Try formula, mold or school"></div>
+<p id="find-n" role="status" class="mut"></p><ul id="find-list" class="found"></ul>
+</dialog>
+<dialog id="reset" aria-labelledby="reset-h"><h2 id="reset-h">Clear your board?</h2><p>This removes everything you saved and every note. It cannot be undone.</p><div class="row"><button type="button" id="reset-no">Keep my board</button><button type="button" id="reset-yes" class="go">Clear everything</button></div></dialog>
+<p id="say" role="status" class="vh"></p>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
