@@ -195,7 +195,7 @@
   /* ---------- shared panel pieces ---------- */
   const goTo = (id, first) =>
     `<button type="button" class="go-to" data-go="${id}" style="--c:var(--${C[id].domain})">${esc(first ? starts(C[id].name) : lower(C[id].name))}</button>`;
-  // "here" is the concept already on screen, so it is plain text instead of a button
+  // "here" is the concept on screen or linked just above, so it is plain text instead of a repeated button
   const linkLi = (l, here) =>
     `<li><p class="say">${here === l.from ? esc(starts(C[l.from].name)) : goTo(l.from, true)} ${esc(l.verb)} ${here === l.to ? esc(lower(C[l.to].name)) : goTo(l.to)}.</p><p class="why">${esc(l.why)}</p>${keepBtn(l.key)}</li>`;
   const sourceLi = (s) =>
@@ -245,7 +245,7 @@ ${n.length ? `<h3>What affects it</h3><ul class="links">${n.map((l) => linkLi(l,
     const s = SIT[id];
     $('panel').innerHTML =
       `<button type="button" class="link" data-view="situations">All situations</button><h2 id="ph" tabindex="-1">${esc(s.name)}</h2><p class="lead">${esc(s.open)}</p>
-<h3>Follow the connections</h3><ol class="links">${s.keys.map((k) => linkLi(L[k])).join('')}</ol>
+<h3>Follow the connections</h3><ol class="links">${s.keys.map((k, i) => linkLi(L[k], L[s.keys[i - 1]]?.to)).join('')}</ol>
 <button type="button" class="go" data-keep-all="${s.keys.join(' ')}">Save all ${s.keys.length} to my board</button>
 <div class="try"><h3>Questions for your team</h3><ul class="dots">${s.asks.map((q) => `<li>${esc(q)}</li>`).join('')}</ul></div>
 <h3>Who should be in the room</h3><p>${esc(s.partners.join(', '))}</p>`;
@@ -303,7 +303,7 @@ ${n.length ? `<h3>What affects it</h3><ul class="links">${n.map((l) => linkLi(l,
         reverse: `The influence runs the other way: ${lower(C[b].name)} reaches ${lower(C[a].name)} in ${steps}.`,
         mixed: `Neither one leads straight to the other, but they meet through ${steps}.`,
       }[r.kind];
-      result = `<h3 id="route-h" tabindex="-1">${esc(intro)}</h3><ol class="links">${path.map((l) => linkLi(l)).join('')}</ol>
+      result = `<h3 id="route-h" tabindex="-1">${esc(intro)}</h3><ol class="links">${path.map((l, i) => linkLi(l, path[i - 1]?.to)).join('')}</ol>
 <div class="row"><button type="button" class="go" data-keep-all="${path.map((l) => l.key).join(' ')}">Save this route</button>${r.list.length > 1 ? `<button type="button" id="another">Show another route (${(route.i % r.list.length) + 1} of ${r.list.length})</button>` : ''}</div>
 <p class="note">Each step is a commonly reported relationship. Together they show how influence can travel, not proof that the first thing causes the last.</p>`;
     }

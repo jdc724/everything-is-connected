@@ -131,7 +131,7 @@ ${seo({ title, description, path, base, data })}
 </header>
 <main id="main" tabindex="-1">
 <div class="hero">
-<nav class="crumbs" aria-label="Breadcrumb"><ol>${trail.map(([name, , href], i) => (i === trail.length - 1 ? `<li aria-current="page">${esc(name)}</li>` : `<li><a href="${href}">${esc(name)}</a></li>`)).join('')}</ol></nav>
+${crumbs.length > 1 ? `<nav class="crumbs" aria-label="Breadcrumb"><ol>${trail.map(([name, , href], i) => (i === trail.length - 1 ? `<li aria-current="page">${esc(name)}</li>` : `<li><a href="${href}">${esc(name)}</a></li>`)).join('')}</ol></nav>` : ''}
 <h1>${esc(heading)}</h1>
 <p>${esc(lead)}</p>
 ${cta}
@@ -224,7 +224,7 @@ for (const x of situations) {
       },
       main: `<h2 class="first">Follow the connections</h2>
 <ol class="links">
-${list(x.keys, (k) => linkLi(link.get(k)))}
+${list(x.keys, (k, i) => linkLi(link.get(k), link.get(x.keys[i - 1])?.to))}
 </ol>
 <div class="try"><h2 class="first">Questions for your team</h2><ul class="dots">${x.questions.map((q) => `<li>${esc(q)}</li>`).join('')}</ul></div>
 <h2>Who should be in the room</h2>

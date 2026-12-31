@@ -41,7 +41,7 @@ const SOURCES = {
   hphomes: ['Quality of Housing: literature summary', 'Healthy People 2030', HP + 'quality-housing'],
   hpjail: ['Incarceration: literature summary', 'Healthy People 2030', HP + 'incarceration'],
   hpcohesion: ['Social Cohesion: literature summary', 'Healthy People 2030', HP + 'social-cohesion'],
-  connection: ['Our Epidemic of Loneliness and Isolation (PDF)', 'U.S. Surgeon General', 'https://www.hhs.gov/sites/default/files/surgeon-general-social-connection-advisory.pdf'],
+  connection: ['Social Connection', 'U.S. Surgeon General', 'https://www.hhs.gov/surgeongeneral/priorities/connection/index.html'],
   socialmedia: ['Social Media and Youth Mental Health', 'U.S. Surgeon General', 'https://www.hhs.gov/surgeongeneral/reports-and-publications/youth-mental-health/social-media/index.html'],
   clas: ['National CLAS Standards', 'HHS Office of Minority Health', 'https://thinkculturalhealth.hhs.gov/clas/standards'],
   law: ['Public Health Law Academy', 'ChangeLab Solutions and CDC', 'https://www.changelabsolutions.org/phla'],

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3 (2026-12-31)
+
+- Steps in a situation or route no longer repeat the link from the step before
+- Social connection source is now a web page instead of a PDF
+
 ## 1.0.2 (2026-12-31)
 
 - Scripts and styles carry a version stamp, so an update never mixes with cached files
