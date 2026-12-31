@@ -449,9 +449,11 @@ ${n.length ? `<h3>What affects it</h3><ul class="links">${n.map((l) => linkLi(l,
     if (location.hash === `#${hash}`) show(true);
     else location.hash = hash;
   };
+  // ?view=heat opens the same view as #heat, for tools and links that drop the part after #
+  const asked = new URL(document.baseURI).searchParams.get('view') || '';
   let started = false;
   function show(moveFocus = started) {
-    const hash = decodeURIComponent(location.hash.slice(1));
+    const hash = decodeURIComponent(location.hash.slice(1)) || (started ? '' : asked);
     if (hash === 'main') return;
     started = true;
     const [head, x, ...rest] = hash.split('-');
@@ -609,9 +611,6 @@ ${n.length ? `<h3>What affects it</h3><ul class="links">${n.map((l) => linkLi(l,
     show();
     fit();
   });
-  // ?view=heat opens the same view as #heat, for tools and links that drop the part after #
-  const asked = new URLSearchParams(location.search).get('view');
-  if (asked && !location.hash) history.replaceState(null, '', `#${encodeURIComponent(asked)}`);
   $('pick').innerHTML = options('', 'All concepts');
   scenes();
   small = innerWidth < 660;

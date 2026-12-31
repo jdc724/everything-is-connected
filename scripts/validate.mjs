@@ -65,7 +65,8 @@ for (const [file, html] of text) {
     JSON.parse(json);
   for (const [, href] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
     if (/^(https?:|mailto:)/.test(href)) continue;
-    const [path, hash] = href.split('#');
+    const [address, hash] = href.split('#');
+    const path = address.split('?')[0];
     let target = path ? normalize(join(dirname(file), path)) : file;
     if (target === '.' || target === './') target = 'index.html';
     if (target.endsWith('/') || ['concepts', 'situations'].includes(target))

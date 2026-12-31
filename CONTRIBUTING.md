@@ -43,7 +43,7 @@ npm run validate
 npm test
 ```
 
-Don't edit files in `concepts/` or `situations/`, `sitemap.xml`, `404.html`, or the marked blocks in `index.html`. The build overwrites them. Update the date in `site.json` when content changes.
+Don't edit files in `concepts/` or `situations/`, `sitemap.xml`, `404.html`, or the marked blocks in `index.html`. The build overwrites them. Update the date in `site.json` and the version in `package.json` with each release. The build stamps that version on scripts and styles, so browsers never mix old and new files.
 
 ## Accessibility
 

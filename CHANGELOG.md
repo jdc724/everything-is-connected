@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 (2026-12-31)
+
+- Scripts and styles carry a version stamp, so an update never mixes with cached files
+
 ## 1.0.1 (2026-12-31)
 
 - Menu links now point at real page sections, and generated pages no longer repeat the home link, as flagged by WAVE

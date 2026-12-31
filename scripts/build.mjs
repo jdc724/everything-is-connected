@@ -13,6 +13,7 @@ const {
   connect: CONNECT,
   repository,
 } = JSON.parse(readFileSync(join(ROOT, 'site.json'), 'utf8'));
+const VERSION = JSON.parse(readFileSync(join(ROOT, 'package.json'), 'utf8')).version;
 const checking = process.argv.includes('--check');
 const NAME = 'Everything Is Connected';
 
@@ -354,7 +355,10 @@ ${list(paths, (p) => `<url><loc>${SITE}${p}</loc><lastmod>${UPDATED}</lastmod></
 /* ---------- write or compare ---------- */
 const stale = [];
 for (const [path, raw] of out) {
-  const text = raw.replace(/\n{2,}/g, '\n');
+  // The version stamp stops a browser from pairing a new page with old cached scripts or styles
+  const text = raw
+    .replace(/\n{2,}/g, '\n')
+    .replace(/(assets\/(?:css|js)\/[\w-]+\.(?:css|js))(?:\?v=[\w.]+)?"/g, `$1?v=${VERSION}"`);
   const file = join(ROOT, path);
   if (existsSync(file) && readFileSync(file, 'utf8') === text) continue;
   stale.push(path);
